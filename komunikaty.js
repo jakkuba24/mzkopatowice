@@ -27,10 +27,9 @@ const KOMUNIKATY = {
         tytul: "Objazd od 20.07.2026",
         tresc: "W związku z przebudową ul. Młyńskiej zostaje wprowadzony objazd przez ul. Monte Cassino. Z obsługi zostają wyłączone przystanki Plac Kilińskiego, Lutyków i Poprzeczna. Na trasie objazdu obowiązują wszystkie przystanki."
         }
-    //...
     ],
     zmiana: [
-    //...
+    
     ]
 };
 
