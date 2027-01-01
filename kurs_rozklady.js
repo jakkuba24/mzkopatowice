@@ -3857,7 +3857,7 @@ const TRASY = {
             ],
             "odcinekWspolny2": [
                 ["Szczerbińska","1",{nz:true}],
-                ["Olejowa","2",{nz:true}],
+                ["Olejowa","1",{nz:true}],
                 ["Elektryczna","2",{nz:true}],
                 ["Lubelska","1",{nz:true}],
                 ["Działkowa","3",{nz:true}],
